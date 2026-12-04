@@ -55,14 +55,19 @@ int main() {
     ShelfScanRobot alice("alice", 2);
     FloorSweepRobot bob("bob", 3);
     vector<WarehouseRobot*> team = {&alice, &bob};
+    
 
-
+    auto markReported = [](string name){
+        cout << name << " 마감 확인" << endl;
+    };
 
     cout << "마감 보고: " << team.size() << "대" << endl;
     for (WarehouseRobot* robot : team) {
         // >>> 여기부터 작성
         // robot이 가리키는 로봇의 report()를 호출한다.
         robot -> report();
+
+        markReported(robot->getName());
         // <<< 여기까지 작성
     }
     return 0;
