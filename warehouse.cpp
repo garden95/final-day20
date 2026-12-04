@@ -43,7 +43,7 @@ public:
     void report() const override {
         // >>> 여기부터 작성
         // 이름과 청소한 구역 수를 출력한다.
-        cout << getName() << " : 바닥 " << zones << "구역 청소" << endl;
+        cout << getName() << ": 바닥" << " "<< zones << "구역 청소" << endl;
     }
 
         // <<< 여기까지 작성
